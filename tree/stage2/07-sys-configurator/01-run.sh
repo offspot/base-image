@@ -15,7 +15,7 @@ EOF
 
 on_chroot << EOF
 python3 -m venv /usr/local/mekhenet-python
-/usr/local/mekhenet-python/bin/pip install fastapi==0.121.0 uvicorn==0.38.0
+/usr/local/mekhenet-python/bin/pip install fastapi==0.121.0 uvicorn==0.38.0 pyyaml==6.0.3
 EOF
 
 install -m 755 files/mekhenet.py       "${ROOTFS_DIR}/usr/local/mekhenet-python/lib/python3.13/site-packages/"
