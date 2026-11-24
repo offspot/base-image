@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Boot-order update support in bridge
 
+### Changed
+
+- APT lists and cache are not included anymore (#80)
+
 ## [1.5.0] - 2026-11-09
 
 ### Changed
