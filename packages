@@ -36,3 +36,6 @@
 
 # iptables mandatory for balena as well as captive-portal
 + iptables
+
+# smartmontools to be able to diagnose disk errors
++ smartmontools
