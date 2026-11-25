@@ -15,13 +15,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Boot-order update support in bridge
 
-### Fixed
-
-- Compose starting despite failed-to-load images (#79)
-
 ### Changed
 
 - APT lists and cache are not included anymore (#80)
+- rpi-eeprom nows does live firmware update and allows downgrades
+  only used in boot-order change scenario of adminui
+
+### Fixed
+
+- Compose starting despite failed-to-load images (#79)
 
 ## [1.5.0] - 2026-11-09
 
