@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed
+
+- locate utils (not used, not working)
+
 ### Added
 
 - Boot-order update support in bridge

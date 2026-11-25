@@ -39,3 +39,6 @@
 
 # smartmontools to be able to diagnose disk errors
 + smartmontools
+
+# remove GNU locate. not used.
+- locate
