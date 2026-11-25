@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Boot-order update support in bridge
 
+### Fixed
+
+- Compose starting despite failed-to-load images (#79)
+
 ### Changed
 
 - APT lists and cache are not included anymore (#80)
