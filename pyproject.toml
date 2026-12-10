@@ -163,6 +163,7 @@ ban-relative-imports = "all"
 [tool.ruff.lint.per-file-ignores]
 # Tests can use magic values, assertions, and relative imports
 "tests/**/*" = ["PLR2004", "S101", "TID252"]
+"**/test_admin.py" = ["T201"]
 
 [tool.pyright]
 include = ["tasks.py", "builder.py"]

@@ -21,7 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - APT lists and cache are not included anymore (#80)
 - rpi-eeprom nows does live firmware update and allows downgrades
   only used in boot-order change scenario of adminui
-- Using offspot-config 2.11.0
+- Using offspot-config 2.12.1
 
 ### Fixed
 

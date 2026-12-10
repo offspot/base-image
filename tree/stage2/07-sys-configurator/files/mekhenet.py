@@ -5,7 +5,6 @@ curl --unix-socket /run/offspot/mekhenet.sock http://host/service-is-enabled/ssh
 
 import contextlib
 import re
-import string
 import subprocess
 import tempfile
 from pathlib import Path
@@ -14,6 +13,7 @@ from typing import Annotated, Any
 import yaml
 from fastapi import FastAPI
 from fastapi import Path as FastAPIPath
+from offspot_runtime.checks import is_valid_admin_password
 
 try:
     from yaml import CDumper as Dumper
@@ -72,12 +72,6 @@ def get_eeprom_config(new_bootorder: str) -> str:
     if not found["BOOT_ORDER"]:
         new_lines.append(f"BOOT_ORDER={new_bootorder}")
     return "\n".join(new_lines)
-
-
-def is_valid_admin_pwd(admin_pwd: str) -> bool:
-    return len(admin_pwd) <= 31 and set(admin_pwd) <= set(
-        string.ascii_uppercase + string.ascii_lowercase + string.digits + "-" + "_"
-    )
 
 
 def update_password_in_compose(adminpass: str):
@@ -212,10 +206,11 @@ async def request_bootorder():
 async def request_adminpass_update(
     adminpass: Annotated[str, FastAPIPath(title="New admin password")],
 ):
-    if not is_valid_admin_pwd(adminpass):
+    is_valid = is_valid_admin_password(adminpass)
+    if not is_valid:
         return {
             "success": False,
-            "details": "Invalid password",
+            "details": is_valid.help_text,
         }
     try:
         update_password_in_compose(adminpass=adminpass)
