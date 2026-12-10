@@ -42,3 +42,6 @@
 
 # remove GNU locate. not used.
 - locate
+
+# Pi5 WiFi driver
+- firmware-brcm80211

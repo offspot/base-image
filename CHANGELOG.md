@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Boot-order update support in bridge
+- Explicitly require brcmfmac_wcc module (via firmware-brcm80211) to prevent Cypress version from being loaded
 
 ### Changed
 

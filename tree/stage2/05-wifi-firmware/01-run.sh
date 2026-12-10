@@ -24,4 +24,9 @@ ln -sf /lib/firmware/cypress/brcmfmac43455-sdio.clm_blob_2021-11-17_rpi /lib/fir
 
 ln -sf /lib/firmware/cypress/brcmfmac43430-sdio.bin_2018-09-11_7.45.98.65 /lib/firmware/cypress/cyfmac43430-sdio.bin
 ln -sf /lib/firmware/cypress/brcmfmac43430-sdio.clm_blob_2018-09-11_7.45.98.65 /lib/firmware/cypress/cyfmac43430-sdio.clm_blob
+
+# make sure the broadcom version of the driver (_wcc) is loaded otherwise only cypress version (_cyw) will
+echo "brcmfmac_wcc" >> /etc/modules-load.d/brcmfmac.conf
+echo "brcmfmac" >> /etc/modules-load.d/brcmfmac.conf
+echo "brcmutil" >> /etc/modules-load.d/brcmfmac.conf
 EOF
