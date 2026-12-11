@@ -15,13 +15,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Boot-order update support in bridge
 - Explicitly require brcmfmac_wcc module (via firmware-brcm80211) to prevent Cypress version from being loaded
+- Diagnostics tools in host (zimcheck, smarmontools)
 
 ### Changed
 
 - APT lists and cache are not included anymore (#80)
 - rpi-eeprom nows does live firmware update and allows downgrades
   only used in boot-order change scenario of adminui
-- Using offspot-config 2.12.1
+- Using offspot-config 2.12.2
 
 ### Fixed
 
